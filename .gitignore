@@ -1,0 +1,31 @@
+# Secrets / keys / local config (never commit)
+*.p8
+*.pem
+*.key
+*.p12
+*.pfx
+*.snk
+AuthKey_*
+.env
+.env.*
+!.env.example
+*credentials*
+*secret*
+*.user
+shell-state.json
+
+# Build artifacts
+dist/
+obj/
+bin/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.zip
+
+.DS_Store
+*.log
+*.tmp
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
