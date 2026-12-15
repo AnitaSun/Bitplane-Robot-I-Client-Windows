@@ -36,7 +36,13 @@ namespace BitplaneRobotI
                 Env = await CoreWebView2Environment.CreateAsync(
                     browserExecutableFolder: null,
                     userDataFolder: userDataFolder,
-                    options: new CoreWebView2EnvironmentOptions());
+                    options: new CoreWebView2EnvironmentOptions
+                    {
+                        // MusicKit の play() はスクリプト起点のため、
+                        // Chromium の autoplay ポリシーで無音・停止になる
+                        // （2026-12-15 実機: playbackState=4 stopped）。
+                        AdditionalBrowserArguments = "--autoplay-policy=no-user-gesture-required",
+                    });
             }
             catch (Exception ex)
             {

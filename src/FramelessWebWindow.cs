@@ -225,8 +225,13 @@ namespace BitplaneRobotI
         private void OnNewWindowRequested(object? sender, CoreWebView2NewWindowRequestedEventArgs e)
         {
             var uri = e.Uri ?? "";
-            if (uri.StartsWith(AppConfig.AppleAuthOrigin, StringComparison.Ordinal))
+            if (uri.StartsWith(AppConfig.AppleAuthOrigin, StringComparison.Ordinal)
+                || uri.Length == 0 || uri == "about:blank")
             {
+                // MusicKit authorize のポップアップは about:blank で開いてから
+                // authorize.music.apple.com へ遷移することがある（2026-12-15
+                // 実機: 窓が出ず authorize が決着しなかった）。空・about:blank
+                // も横取りせず既定ポップアップに委ねる。
                 // MusicKit authorize は opener への postMessage ハンドシェイク
                 // 前提。外部ブラウザへ逃がすとエラー画面になる。
                 // e.NewWindow で自前ポップアップに紐付ける方式（1.1.7）でも
