@@ -2,10 +2,13 @@
 
 Bring the music back
 
-![AC/DC — Discography](docs/images/screenshot-1.png)
-![Björk — Artist Info](docs/images/screenshot-2.png)
-![Bandcamp search and Carpenter Brut — Artist Info](docs/images/screenshot-3.png)
 ![Album art, full window](docs/images/screenshot-4.png)
+
+![AC/DC — Discography](docs/images/screenshot-1.png)
+
+![Björk — Artist Info](docs/images/screenshot-2.png)
+
+![Bandcamp search and Carpenter Brut — Artist Info](docs/images/screenshot-3.png)
 
 ## Download
 
