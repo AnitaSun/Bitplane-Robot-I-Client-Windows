@@ -37,6 +37,8 @@ namespace BitplaneRobotI
         protected virtual int MinDip => 0;
         protected virtual int MaxDip => 0;
         protected virtual bool AllowPanelOpen => false;
+        /// <summary>アプリ本体URLへの遷移（起動・再読み込み）時に呼ばれる。</summary>
+        protected virtual void OnAppNavigation() { }
 
         private const int WmszLeft = 1, WmszRight = 2, WmszTop = 3, WmszTopLeft = 4,
                           WmszTopRight = 5, WmszBottom = 6, WmszBottomLeft = 7, WmszBottomRight = 8;
@@ -208,7 +210,7 @@ namespace BitplaneRobotI
         private void OnNavigationStarting(object? sender, CoreWebView2NavigationStartingEventArgs e)
         {
             var uri = e.Uri ?? "";
-            if (uri.StartsWith(AppConfig.AppOrigin, StringComparison.Ordinal)) return;
+            if (uri.StartsWith(AppConfig.AppOrigin, StringComparison.Ordinal)) { OnAppNavigation(); return; }
             if (uri == "about:blank") return;
             e.Cancel = true;
             // Spotify OAuth は外部ブラウザへ飛ばさず、認証専用ウィンドウで

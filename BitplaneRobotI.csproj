@@ -11,7 +11,7 @@
     <ImplicitUsings>disable</ImplicitUsings>
     <AssemblyName>BitplaneRobotI</AssemblyName>
     <RootNamespace>BitplaneRobotI</RootNamespace>
-    <Version>1.1.8</Version>
+    <Version>1.1.9</Version>
     <Product>Bitplane Robot I</Product>
     <Company>Bitplaneの個人会社</Company>
     <Description>Bitplane Robot I — desktop (C# / WebView2) shell for the Bitplane Robot I PWA</Description>
