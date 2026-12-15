@@ -114,6 +114,23 @@ namespace BitplaneRobotI
         /// 幅は保ったまま高さだけを変え、中心がずれないよう位置を補正して
         /// 作業領域内に収める。同じ形状への通知は無視する。
         /// </summary>
+        /// <summary>
+        /// 起動・再読み込み時は強制的に1:1（2026-12-15 お兄ちゃん指示）。
+        /// YouTube動画の16:9のまま再起動・再読み込みしても正方形へ戻す。
+        /// 辺は現在の幅（保存される正方形時の一辺）をクランプして使う。
+        /// </summary>
+        protected override void OnAppNavigation()
+        {
+            if (_videoMode) { SetAspect(false); return; }
+            if (WindowState != WindowState.Normal) return;
+            var size = Math.Max(AppConfig.MinSize, Math.Min(AppConfig.MaxSize, Width));
+            if (Math.Abs(Width - size) > 0.5 || Math.Abs(Height - size) > 0.5)
+            {
+                Width = size;
+                Height = size;
+            }
+        }
+
         public void SetAspect(bool video)
         {
             if (_videoMode == video) return;

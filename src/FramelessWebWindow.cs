@@ -37,6 +37,8 @@ namespace BitplaneRobotI
         protected virtual int MinDip => 0;
         protected virtual int MaxDip => 0;
         protected virtual bool AllowPanelOpen => false;
+        /// <summary>アプリ本体URLへの遷移（起動・再読み込み）時に呼ばれる。</summary>
+        protected virtual void OnAppNavigation() { }
 
         private const int WmszLeft = 1, WmszRight = 2, WmszTop = 3, WmszTopLeft = 4,
                           WmszTopRight = 5, WmszBottom = 6, WmszBottomLeft = 7, WmszBottomRight = 8;
@@ -208,7 +210,7 @@ namespace BitplaneRobotI
         private void OnNavigationStarting(object? sender, CoreWebView2NavigationStartingEventArgs e)
         {
             var uri = e.Uri ?? "";
-            if (uri.StartsWith(AppConfig.AppOrigin, StringComparison.Ordinal)) return;
+            if (uri.StartsWith(AppConfig.AppOrigin, StringComparison.Ordinal)) { OnAppNavigation(); return; }
             if (uri == "about:blank") return;
             e.Cancel = true;
             // Spotify OAuth は外部ブラウザへ飛ばさず、認証専用ウィンドウで
@@ -225,8 +227,13 @@ namespace BitplaneRobotI
         private void OnNewWindowRequested(object? sender, CoreWebView2NewWindowRequestedEventArgs e)
         {
             var uri = e.Uri ?? "";
-            if (uri.StartsWith(AppConfig.AppleAuthOrigin, StringComparison.Ordinal))
+            if (uri.StartsWith(AppConfig.AppleAuthOrigin, StringComparison.Ordinal)
+                || uri.Length == 0 || uri == "about:blank")
             {
+                // MusicKit authorize のポップアップは about:blank で開いてから
+                // authorize.music.apple.com へ遷移することがある（2026-12-15
+                // 実機: 窓が出ず authorize が決着しなかった）。空・about:blank
+                // も横取りせず既定ポップアップに委ねる。
                 // MusicKit authorize は opener への postMessage ハンドシェイク
                 // 前提。外部ブラウザへ逃がすとエラー画面になる。
                 // e.NewWindow で自前ポップアップに紐付ける方式（1.1.7）でも
