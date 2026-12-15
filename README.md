@@ -1,31 +1,34 @@
 # Bitplane Robot I
 
-Bring the music back
+### _Bring the music back_
 
-![Album art, full window](docs/images/screenshot-4.png)
+<img width="677" height="385" alt="image" src="https://github.com/user-attachments/assets/69a6d878-6166-4722-a486-d821d4e427a1" />
 
-![Björk — Artist Info](docs/images/screenshot-2.png)
+<img width="731" height="404" alt="image" src="https://github.com/user-attachments/assets/1b206ed5-8694-45c0-b7ca-d0fac9ffdaf3" />
 
-
+&nbsp;
 ## Download
-
 [Latest Version (1.1.9)](https://drive.google.com/file/d/1e-jC9mXY8olFF2bJGgQBFtANYMP7I-jq/view?usp=drivesdk)
 
+&nbsp;
 ## Bitplane Robot I
-
 **A music app with no extra UI — just the album art, living on your desktop**
+
 **アルバムアートだけがデスクトップに常駐する、余計なUIのない音楽アプリ**
 
-One player for four sources at once: your hard disk, Bandcamp, YouTube, and Apple Music.
-Automatically finds purchase links, artist info, and discographies.
-Coming later: gathering user ratings and comments, media reviews, and interviews scattered across the web.
-Windows only for now. Mac users, please use the [PWA version](https://bitplane.info/player/).
+&nbsp;
+- One player for four sources at once: `your hard disk`, `Bandcamp`, `YouTube`, and `Apple Music`.
+- Automatically finds `purchase links`, `artist info`, and `discographies`.
+- Coming later: gathering `user ratings` and `comments`, `media reviews`, and `interviews` scattered across the web.
+- Windows only for now. Mac users, please use the [PWA version](https://bitplane.info/player/).
 
-ハードディスク、Bandcamp、YouTube、Apple Musicの4つを同時に開けるミュージックプレイヤー。
-購入リンク、アーティスト情報、ディスコグラフィを自動で拾ってくる仕様。
-方々に散らばるユーザの評価やコメント、メディアの評価やインタビューなども拾ってくるようにする予定。
-いまは Windows 版のみ。Mac の人は[PWA版](https://bitplane.info/player/)を使ってね。
+&nbsp;
+- `ハードディスク`、`Bandcamp`、`YouTube`、`Apple Music`の4つを同時に扱えるミュージックプレイヤー。
+- ネットの海から`購入リンク`、`アーティスト情報`、`ディスコグラフィ`を自動で拾ってくる仕様。
+- 方々に散らばる`ユーザの評価`や`コメント`、`メディアの批評`や`インタビュー`なども拾ってくるようにする予定。
+- いまは Windows 版のみ。Mac の人は[PWA版](https://bitplane.info/player/)を使ってね。
 
+&nbsp;
 ## Changelog / 更新履歴
 
 - v1.0.0 — First release. Still plenty of bugs.
