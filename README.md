@@ -19,13 +19,15 @@
 &nbsp;
 - One player for four sources at once: `your hard disk`, `Bandcamp`, `YouTube`, and `Apple Music`.
 - Automatically finds `purchase links`, `artist info`, and `discographies`.
-- Coming later: gathering `user ratings` and `comments`, `media reviews`, and `interviews` scattered across the web.
+- Also gathers `media reviews` and `interviews` about the artists, scattered across the web.
+- Coming later: gathering `user ratings` and `comments`.
 - Windows only for now. Mac users, please use the [PWA version](https://bitplane.info/player/).
 
 &nbsp;
 - `ハードディスク`、`Bandcamp`、`YouTube`、`Apple Music`の4つを同時に扱えるミュージックプレイヤー。
 - ネットの海から`購入リンク`、`アーティスト情報`、`ディスコグラフィ`を自動で拾ってくる仕様。
-- 方々に散らばる`ユーザの評価`や`コメント`、`メディアの批評`や`インタビュー`なども拾ってくるようにする予定。
+- アーティストの`メディアの批評`や`インタビュー`も、ネットの海から拾ってくる。
+- 方々に散らばる`ユーザの評価`や`コメント`も拾ってくるようにする予定。
 - いまは Windows 版のみ。Mac の人は[PWA版](https://bitplane.info/player/)を使ってね。
 
 &nbsp;
