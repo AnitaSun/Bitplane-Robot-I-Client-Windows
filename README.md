@@ -8,7 +8,7 @@
 
 &nbsp;
 ## Download
-[Latest Version (1.1.9)](https://drive.google.com/file/d/1e-jC9mXY8olFF2bJGgQBFtANYMP7I-jq/view?usp=drivesdk)
+[Latest Version (2.0.0)](https://drive.google.com/file/d/1e-jC9mXY8olFF2bJGgQBFtANYMP7I-jq/view?usp=drivesdk)
 
 &nbsp;
 ## Bitplane Robot I
@@ -33,3 +33,7 @@
 
 - v1.0.0 — First release. Still plenty of bugs.
 - v1.0.0 初期版リリース。まだバグは多いよ。
+- v1.1.1–v1.1.9 — Forgot to write these down.
+- v1.1.1～1.1.9 書き忘れた
+- v2.0.0 — I think it's stable now.
+- v2.0.0 Stable版になったと思う
